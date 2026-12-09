@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 ## National_Stormwater_Calculator_Desktop
 
 This is the source code repository for the desktop version of EPA's National Stormwater Calculator (SWC).  The SWC is a software application that estimates the annual amount of rainwater and frequency of runoff from a specific site. Estimates are based on local soil conditions, land cover, and historic rainfall records. It is designed to be used by anyone interested in reducing runoff from a property, including site developers, landscape architects, urban planners, and homeowners.
